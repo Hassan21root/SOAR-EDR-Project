@@ -248,4 +248,4 @@ SOAR-EDR-Project/
 
 ## 11. Author
 
-**Hassan Adel** — built as a hands-on SOC analyst portfolio project.
+**Hassan Adel** — built as a hands-on SOC analyst project.
